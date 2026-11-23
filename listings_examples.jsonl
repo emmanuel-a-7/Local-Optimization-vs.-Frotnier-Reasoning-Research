@@ -1,4 +1,5 @@
 //All items sourced and checked from eBay website using plain text 
+//Theese are some example listings from my dataset which is in devlopment
 
 {"item_id": null, "title": "ASUS Dual GeForce RTX 5060 Ti Graphics Card Shell & Fans - For Parts Only", "condition": "Parts Only", "price": 49.99, "shipping_cost": 0.0, "seller_feedback_score": 6300, "seller_feedback_pct": 100.0, "url": null}
 {"item_id": null, "title": "MSI GeForce RTX 5060 Ti 8G SHADOW 2X OC PLUS Graphics Card, 8GB GDDR7", "condition": "Pre-Owned", "price": 449.0, "shipping_cost": 31.2, "seller_feedback_score": 907, "seller_feedback_pct": 100.0, "url": null}
